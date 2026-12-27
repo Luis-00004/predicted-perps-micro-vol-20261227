@@ -1,0 +1,10 @@
+# credentials, claim codes and runtime state never enter the repo
+*.key
+*api_key*
+*claim*
+perps-week01.json
+perps-state.json
+state.json
+.env
+__pycache__/
+*.pyc
